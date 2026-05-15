@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>audinote Updates</title>
+    <link>https://github.com/nguyentronghuan101120/app-releases/releases</link>
+    <language>en</language>
+    <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Tue, 27 Jan 2026 17:20:33 +0700</pubDate>
+      <enclosure 
+        url="https://github.com/nguyentronghuan101120/app-releases/releases/download/audinote-v1.0.8/audinote-1.0.8.zip"
+        sparkle:version="8"
+        sparkle:shortVersionString="1.0.8"
+        length="65657817"
+        type="application/octet-stream"
+        sparkle:edSignature="80TJYRElptcHsQCdDF8w9Urm8WgVRvbHBEpxtEiHmTT4YHOVi6MGd0+pzIZHi0J0v9c10TLM8IAUYkCjQf/9CQ=="
+      />
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+    </item>
+  </channel>
+</rss>
